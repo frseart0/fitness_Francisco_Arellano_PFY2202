@@ -1,5 +1,10 @@
+function recurso(ruta) {
+  const base = import.meta.env?.BASE_URL ?? '/'
+  return `${base}${ruta}`
+}
+
 export async function getEntrenamientos() {
-  const respuesta = await fetch('/api/entrenamientos')
+  const respuesta = await fetch(recurso('api/entrenamientos'))
   if (!respuesta.ok) {
     throw new Error('No se pudieron cargar los entrenamientos')
   }
@@ -21,7 +26,7 @@ const CONSULTA_ENTRENAMIENTO = `
 `
 
 export async function getEntrenamiento(id) {
-  const respuesta = await fetch('/graphql', {
+  const respuesta = await fetch(recurso('graphql'), {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({

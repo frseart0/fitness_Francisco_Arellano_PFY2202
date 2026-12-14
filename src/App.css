@@ -1,0 +1,149 @@
+:root {
+  color-scheme: light;
+  --fondo: #f3efe6;
+  --papel: #fffdf8;
+  --tinta: #1c1915;
+  --suave: #5e584e;
+  --linea: #e3dace;
+  --acento: #1d6a43;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+}
+
+.pagina {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.cabecera h1 {
+  margin: 0.3rem 0 0;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.marca {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--acento);
+}
+
+.bajada {
+  max-width: 36rem;
+  color: var(--suave);
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.tarjeta,
+.aviso,
+.detalle {
+  background: var(--papel);
+  border: 1px solid var(--linea);
+  border-radius: 1.25rem;
+  padding: 1.25rem 1.35rem;
+}
+
+.lista .tarjeta {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.categoria {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--acento);
+}
+
+.tarjeta h2,
+.detalle h2,
+.aviso h2 {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+.meta,
+.estado,
+.calorias {
+  margin: 0;
+  color: var(--suave);
+}
+
+.calorias {
+  margin-top: 0.75rem;
+}
+
+.tarjeta button,
+.detalle button,
+.aviso button {
+  justify-self: start;
+  margin-top: 0.75rem;
+  border: 0;
+  background: transparent;
+  color: var(--acento);
+  font-weight: 700;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.aviso,
+.detalle {
+  margin-top: 1.5rem;
+}
+
+.ejercicios {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.ejercicios li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 1px solid var(--linea);
+  border-radius: 1rem;
+  padding: 0.9rem 1rem;
+}
+
+.repeticiones {
+  color: var(--suave);
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .cabecera h1 {
+    font-size: 2rem;
+  }
+
+  .ejercicios li {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}
